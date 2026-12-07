@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RepairRelay — AI maintenance desk for small landlords</title>
+  <meta name="description" content="RepairRelay triages tenant repair requests, suggests a vendor from your list, and waits for your approval before any dispatch. Built for portfolios of 5 to 500 units.">
+  <meta name="theme-color" content="#162033">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="marketing">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#162033"/>
+        <path d="M7 14.2 16 7l9 7.2" fill="none" stroke="#E4C29A" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M10 14.5V24h12V14.5" fill="none" stroke="#F6F1E8" stroke-width="1.8" stroke-linejoin="round"/>
+        <circle cx="16" cy="19.2" r="1.7" fill="#C4844A"/>
+        <path d="M20.2 18.2c1.3 1 1.3 2.2 0 3.2" fill="none" stroke="#E4C29A" stroke-width="1.3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">RepairRelay</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="#problem">Problem</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+      <a class="btn btn-primary" href="app/index.html">Open the desk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Maintenance desk for 5–500 units</p>
+        <h1>Triage the repair. Approve the dispatch. Keep the cost on the unit.</h1>
+        <p class="lede">RepairRelay is an AI maintenance desk for small landlords and independent property managers. It reads tenant texts, emails, web forms, and photo notes, classifies emergency, urgent, or routine, and drafts the vendor message. You approve every outbound message and every dispatch.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="app/index.html">Open the sample desk</a>
+          <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+        </div>
+        <ul class="trust">
+          <li>Human approval on every send</li>
+          <li>Runs in the browser</li>
+          <li>Fictional sample data included</li>
+        </ul>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mock-top">
+          <strong>Sample desk</strong>
+          <span>Hawthorne Court</span>
+        </div>
+        <div class="mock-card">
+          <p class="mock-kicker">Inbox</p>
+          <div class="mock-row">
+            <span class="pill pill-emergency">Emergency</span>
+            <div>
+              <strong>Water pouring through the kitchen ceiling</strong>
+              <span>Marcus Hale · Unit 2B · Text</span>
+            </div>
+          </div>
+          <div class="mock-row">
+            <span class="pill pill-urgent">Urgent</span>
+            <div>
+              <strong>Fridge is warm</strong>
+              <span>Lena Cho · Unit 1A · Photo</span>
+            </div>
+          </div>
+          <div class="mock-row">
+            <span class="pill pill-routine">Routine</span>
+            <div>
+              <strong>Ants along the kitchen baseboard</strong>
+              <span>Chris Adelman · Maple Row B · Text</span>
+            </div>
+          </div>
+          <div class="triage-preview">
+            <p class="mock-kicker">Triage · plumbing</p>
+            <p><strong>Emergency.</strong> Matched active water. Suggested vendor: Rio Plumbing Co.</p>
+            <p class="fine">Follow-up: Is everyone safe, and is the water still spreading?</p>
+            <p class="fine">Dispatch waits for your approval.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="section-head">
+        <p class="eyebrow">The problem</p>
+        <h2>Small portfolios still run repairs out of a personal inbox.</h2>
+        <p>A gas smell and a slow drain land in the same thread. The vendor who actually shows up lives in someone’s memory. The invoice lands somewhere else. The person who owns 20 or 200 units is the dispatcher, the bookkeeper, and the one the tenant is waiting on.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <p class="num">01</p>
+          <h3>Emergencies sit beside dripping faucets</h3>
+          <p>Nothing in a text thread forces a sort. Habitability issues wait in line with closet doors.</p>
+        </article>
+        <article class="card">
+          <p class="num">02</p>
+          <h3>The right vendor lives in someone’s head</h3>
+          <p>Trade, city, and who picks up the phone are rarely written down. A new manager starts from zero.</p>
+        </article>
+        <article class="card">
+          <p class="num">03</p>
+          <h3>The bill never meets the unit</h3>
+          <p>One request becomes a message, a property note, and an invoice in three places. The unit’s history disappears.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head">
+        <p class="eyebrow">Features</p>
+        <h2>A desk for the work between the text and the invoice.</h2>
+        <p>The sample desk runs entirely in your browser. Triage is a visible rule set, so you can see why a request was marked emergency before you approve a thing.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <p class="num">Inbox</p>
+          <h3>Texts, email, forms, and photo notes</h3>
+          <p>Every channel lands in one queue with the unit, the tenant, and the clock.</p>
+        </article>
+        <article class="feature">
+          <p class="num">Triage</p>
+          <h3>Emergency, urgent, or routine</h3>
+          <p>Plumbing, electrical, HVAC, appliance, pest, locksmith, or general — with the phrase that triggered the call.</p>
+        </article>
+        <article class="feature">
+          <p class="num">Questions</p>
+          <h3>The next question, already drafted</h3>
+          <p>Safety, shutoff, spread, model numbers, pets. You record the tenant’s answer on the request.</p>
+        </article>
+        <article class="feature">
+          <p class="num">Vendors</p>
+          <h3>Your list, matched by trade and city</h3>
+          <p>Suggestions come from the directory you keep, with room to add a vendor on this device.</p>
+        </article>
+        <article class="feature">
+          <p class="num">Approval</p>
+          <h3>Nothing goes out on its own</h3>
+          <p>Tenant, vendor, and owner drafts stay editable until you check the approval box and mark them sent.</p>
+        </article>
+        <article class="feature">
+          <p class="num">Ledger</p>
+          <h3>Access windows and cost per unit</h3>
+          <p>Schedule the visit, then file estimated, invoiced, and paid amounts against the property.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="section-head">
+        <p class="eyebrow">How it works</p>
+        <h2>Four steps, and a person still owns the send button.</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <p class="num">Step 1</p>
+          <h3>The request lands</h3>
+          <p>A text, an email, a web form, or a photo note opens a work order on the unit.</p>
+        </article>
+        <article class="step">
+          <p class="num">Step 2</p>
+          <h3>The desk classifies it</h3>
+          <p>Urgency, trade, follow-up questions, and a vendor from your list show up with the reason attached.</p>
+        </article>
+        <article class="step">
+          <p class="num">Step 3</p>
+          <h3>You approve the dispatch</h3>
+          <p>Drafts for the tenant, the vendor, and the owner wait until you approve them. The demo never delivers a message.</p>
+        </article>
+        <article class="step">
+          <p class="num">Step 4</p>
+          <h3>You schedule and file the cost</h3>
+          <p>Set an access window, move the card to completed, and keep the invoice on that unit.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="approval-title">
+      <div>
+        <p class="eyebrow">Human in the loop</p>
+        <h2 id="approval-title">The desk prepares the work. You release it.</h2>
+        <p>RepairRelay is aimed at owner-operators and independent managers who still want a name on every tenant update and every truck roll.</p>
+      </div>
+      <ol>
+        <li>Classification stays visible, including a weak match you should override.</li>
+        <li>Vendor choice starts from your directory and can be changed before a draft exists.</li>
+        <li>Marking a message sent only updates this browser. No text or email leaves the page.</li>
+      </ol>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="section-head">
+        <p class="eyebrow">Example pricing</p>
+        <h2>Hypothetical packages for a conversation, not a checkout.</h2>
+        <p>These prices are examples for illustration. RepairRelay does not bill anyone from this page. Nothing here is a live offer, a quote, or a subscription you can buy.</p>
+      </div>
+      <div class="price-grid">
+        <article class="price">
+          <p class="example-tag">Example price</p>
+          <h3>Starter</h3>
+          <p class="amount">$49 <span>/ month</span></p>
+          <ul>
+            <li>Up to 25 units</li>
+            <li>Shared inbox and triage</li>
+            <li>One desk user</li>
+            <li>Approval on every send</li>
+          </ul>
+          <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+        </article>
+        <article class="price is-featured">
+          <p class="example-tag">Example price</p>
+          <h3>Desk</h3>
+          <p class="amount">$149 <span>/ month</span></p>
+          <ul>
+            <li>Up to 150 units</li>
+            <li>Vendor directory and dispatch drafts</li>
+            <li>Access windows</li>
+            <li>Cost ledger by unit</li>
+          </ul>
+          <a class="btn btn-brass" href="app/index.html">Preview the desk</a>
+        </article>
+        <article class="price">
+          <p class="example-tag">Example price</p>
+          <h3>Portfolio</h3>
+          <p class="amount">$399 <span>/ month</span></p>
+          <ul>
+            <li>Up to 500 units</li>
+            <li>Several properties, one queue</li>
+            <li>Owner updates for clients</li>
+            <li>Roll-up of estimated, invoiced, and paid</li>
+          </ul>
+          <a class="btn btn-ghost" href="#waitlist">Join the waitlist</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>Straight answers about this demo.</h2>
+      </div>
+      <details open>
+        <summary>Does approving a message text or email anyone?</summary>
+        <p>No. Approval marks the draft as sent inside this browser and stores it in local storage. RepairRelay does not connect to a phone, an inbox, or a payment service.</p>
+      </details>
+      <details>
+        <summary>Who is it for?</summary>
+        <p>Small US landlords and independent property managers with roughly 5 to 500 rental units. The sample company, Rivera Residential, is fictional.</p>
+      </details>
+      <details>
+        <summary>How does triage decide emergency versus routine?</summary>
+        <p>In this demo, keyword rules in the page look for phrases such as gas, pouring water, sparks, no heat, not cooling, or ants. The panel shows the phrase that matched. You can override urgency and trade before anything is drafted.</p>
+      </details>
+      <details>
+        <summary>Where is the data stored?</summary>
+        <p>Waitlist entries and the desk both stay in local storage on your device. There is no account and no server behind this site. Use Reset sample data inside the desk to restore the fictional portfolio.</p>
+      </details>
+      <details>
+        <summary>Are the prices real?</summary>
+        <p>No. Starter at $49, Desk at $149, and Portfolio at $399 are hypothetical examples labeled on each card. They are not an offer and cannot be purchased here.</p>
+      </details>
+      <details>
+        <summary>Can I add my own request and watch it get triaged?</summary>
+        <p>Yes. Open the desk and choose New request, or triage the untagged gas-smell email already in the inbox. The card moves from New to Triaged after the rules run.</p>
+      </details>
+    </section>
+
+    <section class="section" id="waitlist">
+      <div class="waitlist-wrap">
+        <div>
+          <p class="eyebrow">Waitlist</p>
+          <h2>Leave a note on this device.</h2>
+          <p class="lede">Tell us who you are and how many units you cover. The form checks your answers and saves them in this browser only. It does not email you and it does not create an account.</p>
+        </div>
+        <div>
+          <div class="success-card" id="waitlist-success" hidden>
+            <h3>You’re on the list, <span data-success-name>friend</span>.</h3>
+            <p data-success-role></p>
+            <p data-success-note>Saved on this device only. There is no mailing server behind this form.</p>
+            <div class="form-actions">
+              <a class="btn btn-primary" href="app/index.html">Open the sample desk</a>
+              <button class="btn btn-ghost" id="waitlist-edit" type="button">Update details</button>
+            </div>
+          </div>
+          <form id="waitlist-form" novalidate>
+            <p class="form-summary" id="form-summary" hidden></p>
+            <div class="form-grid">
+              <label class="field" data-field="name">
+                <span>Name</span>
+                <input name="name" type="text" autocomplete="name" required>
+                <p class="field-error"></p>
+              </label>
+              <label class="field" data-field="email">
+                <span>Email</span>
+                <input name="email" type="email" autocomplete="email" required>
+                <p class="field-error"></p>
+              </label>
+              <label class="field" data-field="role">
+                <span>Role</span>
+                <select name="role" required>
+                  <option value="">Choose one</option>
+                  <option>Small landlord</option>
+                  <option>Independent property manager</option>
+                  <option>Owner-operator</option>
+                  <option>Other</option>
+                </select>
+                <p class="field-error"></p>
+              </label>
+              <label class="field" data-field="units">
+                <span>Units you cover</span>
+                <select name="units" required>
+                  <option value="">Choose a range</option>
+                  <option>Fewer than 5</option>
+                  <option>5–25</option>
+                  <option>26–100</option>
+                  <option>101–500</option>
+                  <option>More than 500</option>
+                </select>
+                <p class="field-error"></p>
+              </label>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit">Save my place</button>
+              <p class="fine">Stored locally as a demo. See the <a href="privacy.html">privacy note</a>.</p>
+            </div>
+          </form>
+          <noscript>
+            <p>JavaScript is required to save your place in this browser.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#162033"/>
+            <path d="M7 14.2 16 7l9 7.2" fill="none" stroke="#E4C29A" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M10 14.5V24h12V14.5" fill="none" stroke="#F6F1E8" stroke-width="1.8"/>
+            <circle cx="16" cy="19.2" r="1.7" fill="#C4844A"/>
+          </svg>
+          <span>RepairRelay</span>
+        </a>
+        <p>An AI maintenance desk for small landlords and independent property managers. This site is a working demo with fictional sample data.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="app/index.html">Open the desk</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Example pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="#waitlist">Waitlist</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="mailto:hello@repairrelay.example">hello@repairrelay.example</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Legal</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal-line">© 2026 RepairRelay demo. Sample tenants, vendors, and invoices are fictional. Pricing on this page is hypothetical.</p>
+  </footer>
+  <script src="js/landing.js"></script>
+</body>
+</html>
